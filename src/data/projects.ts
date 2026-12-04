@@ -1,5 +1,6 @@
 import type { Dictionary } from '../i18n';
 import registreeShot from '../assets/registree.png';
+import granitoShot from '../assets/granito.png';
 
 export interface Project {
   id: keyof Dictionary['projects']['items'];
@@ -22,6 +23,16 @@ export const projects: Project[] = [
       demo: 'https://registree-ochre.vercel.app',
       front: 'https://github.com/PiolaPiolaPiola/registree-frontend',
       back: 'https://github.com/PiolaPiolaPiola/registree-backend',
+    },
+  },
+  {
+    id: 'granito',
+    level: 2,
+    name: 'Granito Studio',
+    image: granitoShot,
+    tags: ['React', 'TypeScript', 'Three.js', 'MUI', 'Node + Express', 'MongoDB'],
+    links: {
+      demo: 'https://granito-studio.onrender.com',
     },
   },
 ];

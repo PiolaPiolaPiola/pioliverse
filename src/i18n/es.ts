@@ -120,7 +120,7 @@ export const es = {
   projects: {
     label: '05 · bóvedas_del_pioliverse',
     title: 'Proyectos desbloqueados',
-    progress: '1 / ∞ niveles completados',
+    progress: '2 / ∞ niveles completados',
     level: 'NIVEL',
     unlocked: 'DESBLOQUEADO',
     open: 'Abrir bóveda',
@@ -129,7 +129,7 @@ export const es = {
     back: 'Back',
     screenshotAlt: 'Captura de',
     locked: {
-      level: 'NIVEL 02 · ???',
+      level: 'NIVEL 03 · ???',
       title: 'Bóveda en construcción',
       loading: 'cargando nivel...',
     },
@@ -141,6 +141,7 @@ export const es = {
     },
     items: {
       registree: 'Dashboard gerencial de productos con autenticación JWT por roles (ADMIN / USER), CRUD de productos y usuarios, y métricas en gráficas.',
+      granito: 'Configurador 3D de cocinas, baños y salas para una empresa de mármoles y granitos: arma el espacio, prueba piedras sobre el mesón, saca cotizaciones y exporta el diseño. Con IA opcional para diseñar desde una foto.',
     },
   },
   contact: {
