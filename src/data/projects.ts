@@ -1,6 +1,7 @@
 import type { Dictionary } from '../i18n';
 import registreeShot from '../assets/registree.png';
 import granitoShot from '../assets/granito.png';
+import piolapisShot from '../assets/piolapis-catalog.png';
 
 export interface Project {
   id: keyof Dictionary['projects']['items'];
@@ -33,6 +34,16 @@ export const projects: Project[] = [
     tags: ['React', 'TypeScript', 'Three.js', 'MUI', 'Node + Express', 'MongoDB'],
     links: {
       demo: 'https://granito-studio.onrender.com',
+    },
+  },
+  {
+    id: 'piolapis',
+    level: 3,
+    name: 'PiolAPIs Catalog',
+    image: piolapisShot,
+    tags: ['React', 'TypeScript', 'Vite', 'Node.js', 'AWS Amplify', 'API Gateway', 'Lambda', 'RDS PostgreSQL'],
+    links: {
+      demo: 'https://piolapis-catalog.amplify.app/',
     },
   },
 ];
