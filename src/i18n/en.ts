@@ -122,7 +122,7 @@ export const en: Dictionary = {
   projects: {
     label: '05 · pioliverse_vaults',
     title: 'Unlocked projects',
-    progress: '2 / ∞ levels completed',
+    progress: '3 / ∞ levels completed',
     level: 'LEVEL',
     unlocked: 'UNLOCKED',
     open: 'Open vault',
@@ -131,7 +131,7 @@ export const en: Dictionary = {
     back: 'Back',
     screenshotAlt: 'Screenshot of',
     locked: {
-      level: 'LEVEL 03 · ???',
+      level: 'LEVEL 04 · ???',
       title: 'Vault under construction',
       loading: 'loading level...',
     },
@@ -144,6 +144,7 @@ export const en: Dictionary = {
     items: {
       registree: 'Management dashboard for products with role-based JWT auth (ADMIN / USER), products and users CRUD, and charts with metrics.',
       granito: '3D configurator for kitchens, bathrooms and living rooms for a marble and granite company: build the space, try stones on the countertop, generate quotes and export the design. Optional AI to design from a photo.',
+      piolapis: 'Catalog to document APIs with a standard structure and compliance rules: entities, standards, audit and export. Built in a hackathon with AWS Amplify, Lambda, API Gateway and RDS PostgreSQL.',
     },
   },
   contact: {
